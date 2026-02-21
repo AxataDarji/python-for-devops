@@ -1,0 +1,10 @@
+{
+    "flight_date": "2026-01-10",
+    "flight_status": "scheduled",
+    "airline": "Air Canada",
+    "flight_number": "AC619",
+    "departure_airport": "Halifax International",
+    "departure_scheduled": "2026-01-10T18:40:00+00:00",
+    "arrival_airport": "Lester B. Pearson International",
+    "arrival_scheduled": "2026-01-10T20:20:00+00:00"
+}
